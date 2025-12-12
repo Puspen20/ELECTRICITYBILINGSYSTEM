@@ -1,0 +1,10 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "d:\\Downloads\\mysql-connector-java-8.0.28.jar"
+    ],
+    "jdk.advanced.disable.nbjavac": false,
+    "java.debug.settings.onBuildFailureProceed": true
+}
